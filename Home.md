@@ -1,1 +1,7 @@
-Welcome to the jackson-module-jaxb-annotations wiki!
+# Jackson Core Annotations root page
+
+Quick links:
+
+* Licensing: Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+* [[Documentation]]
+* [[Downloads]]

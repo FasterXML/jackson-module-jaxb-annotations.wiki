@@ -1,4 +1,4 @@
-# Jackson Core Annotations root page
+# Jackson Core Annotations
 
 Quick links:
 

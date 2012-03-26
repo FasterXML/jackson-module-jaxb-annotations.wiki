@@ -1,4 +1,4 @@
-# Jackson Core Annotations: Downloads
+# Jackson Core Annotations: download
 
 (TO BE WRITTEN)
 

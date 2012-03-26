@@ -1,4 +1,4 @@
-# Jackson Core Annotations: download
+# Jackson module JAXB annotations: download
 
 ## Snapshots
 

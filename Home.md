@@ -1,4 +1,4 @@
-# Jackson Core Annotations
+# Jackson module JAXB annotations
 
 Quick links:
 

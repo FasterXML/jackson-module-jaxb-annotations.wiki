@@ -13,7 +13,17 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Download
 
-### Snapshots:
+Official versions can be found from the Central Maven repository. Links below point to locations within this repository.
+
+### Stable: 2.1
+
+* [[2.1.0 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.0/jackson-module-jaxb-annotations-2.1.0.jar ]] (08-Oct-2012)
+
+### Previous stable releases
+
+* [[2.0.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.0.5/jackson-module-jaxb-annotations-2.0.5.jar ]] (27-Jul-2012)
+
+### Snapshots
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 
@@ -22,11 +32,3 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
       <name>Sonatype Nexus Snapshots</name>
       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
     </snapshotRepository>
-
-### Stable version: 2.1
-
-* [[2.1.0 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.0/jackson-module-jaxb-annotations-2.1.0.jar ]] (08-Oct-2012)
-
-### Previous versions
-
-* [[2.0.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.0.5/jackson-module-jaxb-annotations-2.0.5.jar ]] (27-Jul-2012)

@@ -18,11 +18,11 @@ Official versions can be found from the Central Maven repository. Links below po
 
 ### Stable: 2.2
 
-* [[2.2.0 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.0/jackson-module-jaxb-annotations-2.2.0.jar ]] (22-Apr-2013)
+* [[2.2.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.1/jackson-module-jaxb-annotations-2.2.1.jar ]] (03-May-2013)
 
 ### Previous stable releases
 
-* [[2.1.2 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.2/jackson-module-jaxb-annotations-2.1.2.jar ]] (11-Nov-2012)
+* [[2.1.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.5/jackson-module-jaxb-annotations-2.1.5.jar ]] (02-May-2013)
 * [[2.0.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.0.5/jackson-module-jaxb-annotations-2.0.5.jar ]] (27-Jul-2012)
 
 ### Snapshots

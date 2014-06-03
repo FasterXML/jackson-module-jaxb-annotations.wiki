@@ -8,24 +8,26 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.2.x | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.2.0/]]
-* [[2.1.x | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.1.1/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.0.5/]]
+* [[2.4 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.4.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.1.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.0.5/]]
 
-## Download
+## Artifacts
 
-Official versions can be found from the Central Maven repository. Links below point to locations within this repository.
+Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
-### Stable: 2.2
+* Group id: com.fasterxml.jackson.module
+* Artifact id: jackson-module-jaxb-annotations
 
-* [[2.2.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.1/jackson-module-jaxb-annotations-2.2.1.jar ]] (03-May-2013)
+New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 
-### Previous stable releases
+Here are quick links to the central Maven repository for manual downloading:
 
-* [[2.1.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.5/jackson-module-jaxb-annotations-2.1.5.jar ]] (02-May-2013)
+* 2.4: [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.4.0/jackson-module-jaxb-annotations-2.4.0.jar]] (02-Jun-2014)
+* 2.2: [[2.2.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.1/jackson-module-jaxb-annotations-2.2.1.jar ]] (03-May-2013)
+* 2.1: [[2.1.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.5/jackson-module-jaxb-annotations-2.1.5.jar ]] (02-May-2013)
 * [[2.0.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.0.5/jackson-module-jaxb-annotations-2.0.5.jar ]] (27-Jul-2012)
-
-### Snapshots
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 

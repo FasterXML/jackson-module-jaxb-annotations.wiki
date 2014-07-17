@@ -25,7 +25,8 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 Here are quick links to the central Maven repository for manual downloading:
 
 * 2.4: [[2.4.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.4.1/jackson-module-jaxb-annotations-2.4.1.jar]] (17-Jun-2014)
-* 2.2: [[2.2.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.1/jackson-module-jaxb-annotations-2.2.1.jar ]] (03-May-2013)
+* 2.3: [[2.3.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.3.4/jackson-module-jaxb-annotations-2.3.4.jar ]] (17-Jul-2014)
+* 2.2: [[2.2.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.4/jackson-module-jaxb-annotations-2.2.4.jar ]] (10-Jun-2014)
 * 2.1: [[2.1.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.1.5/jackson-module-jaxb-annotations-2.1.5.jar ]] (02-May-2013)
 * [[2.0.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.0.5/jackson-module-jaxb-annotations-2.0.5.jar ]] (27-Jul-2012)
 

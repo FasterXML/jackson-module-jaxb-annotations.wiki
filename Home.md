@@ -8,6 +8,9 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [[2.7 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.7/]]
+* [[2.6 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.6/]]
+* [[2.5 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.4.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-module-jaxb-annotations/javadoc/2.1.1/]]
@@ -24,6 +27,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.7: [[2.7.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.4.1/jackson-module-jaxb-annotations-2.7.0.jar]] (10-Jan-2016)
 * 2.4: [[2.4.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.4.1/jackson-module-jaxb-annotations-2.4.1.jar]] (17-Jun-2014)
 * 2.3: [[2.3.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.3.4/jackson-module-jaxb-annotations-2.3.4.jar ]] (17-Jul-2014)
 * 2.2: [[2.2.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.2.4/jackson-module-jaxb-annotations-2.2.4.jar ]] (10-Jun-2014)
